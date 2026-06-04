@@ -9,28 +9,57 @@ Este repositorio reúne desafíos, ejercicios y casos de prueba automatizados re
 Los proyectos tienen como objetivo aplicar buenas prácticas de QA, validar funcionalidades críticas de aplicaciones web y fortalecer conocimientos en pruebas End-to-End (E2E) mediante Cypress.
 
 🛠️ Tecnologías Utilizadas
+
 ⚡ Cypress
+
 💻 JavaScript
+
 🟢 Node.js
+
 🌿 Git
+
 🐙 GitHub
+
+
+
 📂 Casos de Prueba Implementados
+
 🔐 Login
+
 Inicio de sesión exitoso.
+
 Validación de credenciales inválidas.
+
 Verificación de acceso a la aplicación.
+
+
 📦 Inventario
+
 Validación de visualización de productos.
+
 Verificación de elementos disponibles en el inventario.
+
+
 🛒 Carrito de Compras
+
 Agregado de productos al carrito.
+
 Validación de productos agregados.
+
 Eliminación de productos del carrito.
+
+
 🧾 Checkout
+
 Finalización exitosa del proceso de compra.
+
 Validación de campos obligatorios.
+
 Verificación de mensajes de error.
+
+
 📁 Estructura del Proyecto
+
 QA XACADEMY 2026
 │
 ├── cypress
@@ -46,23 +75,43 @@ QA XACADEMY 2026
 ├── cypress.config.js
 ├── package.json
 └── package-lock.json
+
+
 🎯 Objetivos de Aprendizaje
+
 Aplicar conceptos de QA Automation.
+
 Automatizar escenarios funcionales reales.
+
 Mejorar la cobertura de pruebas.
+
 Utilizar buenas prácticas de automatización.
+
 Desarrollar habilidades en Cypress y JavaScript.
+
 Comprender el ciclo de vida de las pruebas automatizadas.
+
 📚 Conceptos Practicados
+
 ✅ Diseño de casos de prueba.
+
 ✅ Automatización de pruebas End-to-End (E2E).
+
 ✅ Uso de selectores y localizadores.
+
 ✅ Assertions.
+
 ✅ Hooks (before, beforeEach).
+
 ✅ Organización de suites de pruebas.
+
 ✅ Gestión de datos de prueba.
+
 ✅ Identificación y reporte de defectos.
+
 ✅ Mantenimiento de scripts automatizados.
+
+
 🌱 En constante aprendizaje
 
 Este repositorio se encuentra en continua actualización con nuevas prácticas, ejercicios y proyectos desarrollados durante mi formación y crecimiento profesional en QA Automation.
@@ -72,5 +121,7 @@ Este repositorio se encuentra en continua actualización con nuevas prácticas, 
 María Pia Vega
 
 🎓 Analista en Sistemas de Computación
+
 🧪 QA Automation en formación | Testing de Software
+
 📧 piavega3@gmail.com
